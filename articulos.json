@@ -122,6 +122,16 @@
     "contenido": "Textos/articulos/cnv_y_criptomonedas_en_argentina__qué_cambia_para_los_exchanges_y_qué_derechos_tiene_el_usuario.txt",
     "seo_title": "CNV y criptomonedas en Argentina: qué cambia en 2026",
     "descripcion": "La CNV actualizó las reglas para los proveedores de criptomonedas en Argentina. Conocé qué establece la RG 1172/2026 y cómo afecta a los usuarios."
-}    
+},
+{
+    "id": "articulo18",
+    "titulo": "Computación cuántica: ¿realmente puede romper la seguridad de Bitcoin y tus claves bancarias?",
+    "fecha": "2026-12-04",
+    "imagen": "imagenes/computacion_cuantica_seguridad.png",
+    "contenido": "Textos/articulos/computacion_cuantica_realmente_puede_romper_la_seguridad_de_bitcoin_y_tus_claves_bancarias.txt",
+    "seo_title": "Computación cuántica y seguridad: ¿peligran Bitcoin y tus claves?",
+    "descripcion": "Analizamos el miedo alrededor de la computación cuántica: cuánto falta para que sea un riesgo real y cómo se preparan Bitcoin y los bancos."
+}
+  
     
 ] 
